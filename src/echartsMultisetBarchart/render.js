@@ -2,8 +2,9 @@ import * as echarts from "echarts/core";
 import { BarChart } from "echarts/charts";
 import { SVGRenderer } from "echarts/renderers";
 import { GridComponent } from "echarts/components";
+import { LegacyGridContainLabel } from "echarts/features";
 
-echarts.use([GridComponent, BarChart, SVGRenderer]);
+echarts.use([GridComponent, LegacyGridContainLabel, BarChart, SVGRenderer]);
 
 export function render(
   node,
